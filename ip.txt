@@ -1,27 +1,2 @@
-{
-  "log": {
-    "loglevel": "warning"
-  },
-  "inbounds": [
-    {
-      "listen": "127.0.0.1",
-      "port": 9939,
-      "protocol": "vmess",
-      "settings": {
-        "clients": [
-          {
-            "id": "c692503e-a4a4-4b35-bf45-84f13c876e6a",
-            "alterId": 0
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "none",
-        "wsSettings": {
-          "path": "/"
-        }
-      }
-    }
-  ]
-}
+160.187.246.224
+14445
